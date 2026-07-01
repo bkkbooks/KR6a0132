@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0132/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說給孤長者女得度因緣經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T02/T02n0130.xml
+    old_id: T02n0130
+hash: sha256:69a56e1d326ef9ffe5a52865fcade7469d50faeb92fd0eb3eddd717e39214d8d

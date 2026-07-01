@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6a0132/T/v1
+canonical_location: https://kanripo.org/bkk/KR6a0132/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說給孤長者女得度因緣經
+  identifiers:
+    krp: KR6a0132
+    cbeta: T02n0130
+    cbeta_old_id: T02n0130
+    authorityid: CA0001515
+    json_key: T0130
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T02/T02n0130.xml
+    old_id: T02n0130
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0132_000-T.yaml, hash: 'sha256:69a56e1d326ef9ffe5a52865fcade7469d50faeb92fd0eb3eddd717e39214d8d'}
+  - {seq: 1, filename: KR6a0132_001-T.yaml, hash: 'sha256:4dc8f4097cc4ea268524950dcff37f9da8acd98e820bedab7e219348bc42b182'}
+  - {seq: 2, filename: KR6a0132_002-T.yaml, hash: 'sha256:41ede58943a7ba4d2594cb657d05bb1bc2dd6f828fb5434f4866361b4002340f'}
+  - {seq: 3, filename: KR6a0132_003-T.yaml, hash: 'sha256:a20ca124e1d1dd1abdc1187a5b9fda084ecd6ac3c05810a55c34794343072887'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0132_000-T.markers.yaml, hash: 'sha256:a579787de879a62613c4d0c479c5b5400e2e367f5035b9b5c8dcd77a342f0a7b'}
+  - {seq: 1, role: markers, filename: assets/KR6a0132_001-T.markers.yaml, hash: 'sha256:836b15a3e296d9de9c911f4a6b018e93bfc52495f581d5d168f51564754b26ac'}
+  - {seq: 2, role: markers, filename: assets/KR6a0132_002-T.markers.yaml, hash: 'sha256:a3cd9053d22bb8f41f1c5064d1f7bbf4381555e663d0133e827223ee039a6212'}
+  - {seq: 3, role: markers, filename: assets/KR6a0132_003-T.markers.yaml, hash: 'sha256:4f71cf90c1b9cb2152fd8c69134479b1bc35e577a015f1515adc27c2d98b2fe5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0132_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3034
+  label: '佛說給孤長者女得度因緣經
+
+    卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0132_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3576
+  label: '佛說給孤長者女得度因緣經
+
+    卷中'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0132_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 5245
+  label: '佛說給孤長者女得度因緣經
+
+    卷下'
+  type: juan
+  level: 1
+hash: sha256:da6b41c676a666a893dbc6ef97dadf4bfd32ccd2f2c54f3cb2609e00a7e4d343
